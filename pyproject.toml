@@ -1,0 +1,25 @@
+[project]
+name = "neptune-pt"
+version = "0.0.1"
+description = "PyTorch port of 'Scaling Physics-Informed Hard Constraints with MoE' (ICLR 2024)"
+authors = [
+    { name = "PyTorch conversion of Chalapathi, Du & Krishnapriyan (Berkeley)" }
+]
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.1.0",
+    "theseus-ai>=0.2.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "h5py>=3.8",
+    "PyYAML>=6.0",
+    "tqdm>=4.65",
+    "matplotlib>=3.7",
+]
+
+[tool.setuptools]
+packages = ["neptune_pt"]
+
+[build-system]
+requires      = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.backends.legacy:build"

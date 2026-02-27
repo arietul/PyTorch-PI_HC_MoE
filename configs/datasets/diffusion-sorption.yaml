@@ -1,0 +1,7 @@
+name: "diffusion-sorption"
+batch_size: 4
+# Update this path to your local PDEBench data:
+data_root: "/path/to/data/1D_diff-sorp_NA_NA.h5"
+train_frac: 0.8
+num_workers: 4
+prefetch: 4

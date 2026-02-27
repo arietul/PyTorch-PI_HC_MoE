@@ -1,0 +1,28 @@
+# Core deep learning
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Differentiable nonlinear optimisation (replaces JAX optimistix/jaxopt)
+theseus-ai>=0.2.0
+
+# Scientific computing
+numpy>=1.24
+scipy>=1.10
+
+# Data loading
+h5py>=3.8          # HDF5 datasets (PDEBench format)
+PyYAML>=6.0
+
+# Training utilities
+tqdm>=4.65
+loguru>=0.7
+
+# Experiment tracking (optional but recommended)
+wandb>=0.15
+
+# Visualisation
+matplotlib>=3.7
+Pillow>=9.0
+
+# Type annotations
+torchtyping>=0.1.4

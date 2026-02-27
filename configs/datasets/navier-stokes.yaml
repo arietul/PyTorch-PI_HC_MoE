@@ -1,0 +1,8 @@
+name: "navier-stokes"
+batch_size: 4
+# Update this path to your local NS data:
+data_root: "/path/to/data/NavierStokes_V1e-4_N1000_T50.h5"
+train_frac: 0.8
+num_workers: 4
+prefetch: 4
+t: 20   # Number of time steps to use (set to null for all)
